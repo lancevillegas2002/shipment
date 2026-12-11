@@ -1,0 +1,3 @@
+export default function SummaryCards({items}){
+  return <div className="summary-grid" style={{'--summary-count':items.length}} aria-label="Page summary">{items.map(({label,value,description,icon:Icon,tone,onClick,active})=>{const content=<><span className="summary-top"><span>{label}</span>{Icon&&<Icon size={16} aria-hidden="true"/>}</span><strong className="summary-value">{value}</strong><span className="summary-description">{description}</span></>;return onClick?<button key={label} type="button" className={`summary-card ${tone||''}`} aria-pressed={Boolean(active)} onClick={onClick}>{content}</button>:<div key={label} className={`summary-card ${tone||''}`}>{content}</div>})}</div>
+}

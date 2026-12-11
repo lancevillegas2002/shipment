@@ -1,0 +1,570 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    --background: 0 0% 98%; --foreground: 240 10% 4%;
+    --card: 0 0% 100%; --card-foreground: 240 10% 4%;
+    --popover: 0 0% 100%; --popover-foreground: 240 10% 4%;
+    --primary: 172 66% 50%; --primary-foreground: 175 77% 17%;
+    --secondary: 240 5% 96%; --secondary-foreground: 240 6% 10%;
+    --muted: 240 5% 96%; --muted-foreground: 240 4% 46%;
+    --accent: 166 76% 90%; --accent-foreground: 175 77% 20%;
+    --destructive: 0 72% 51%; --destructive-foreground: 0 0% 100%;
+    --border: 240 6% 90%; --input: 240 6% 90%; --ring: 173 80% 36%;
+    --radius: 0.5rem;
+  }
+  * { @apply border-border; }
+  body { @apply m-0 min-w-[320px] bg-background text-foreground antialiased; font-family: Inter, Arial, sans-serif; }
+}
+
+/* Approved Shipment color theme and pricing matrix */
+:root{--background:220 20% 95%;--foreground:250 9% 15%;--primary:247 65% 58%;--primary-foreground:0 0% 100%;--accent:250 100% 96%;--accent-foreground:249 50% 49%;--ring:247 65% 58%;--muted:245 25% 96%;--muted-foreground:250 8% 43%;--border:240 20% 91%;--input:240 20% 88%;--radius:.375rem;--shipment-purple:#6050da;--shipment-orange:#b43c16;--shipment-header:#f3f4fb;--shipment-border:#e5e5ee}
+body{font-family:Inter,Arial,sans-serif;font-size:13px;color:#24232a;background:#eceef2}.shipment-shell{display:flex;min-height:100vh;gap:12px;padding:10px}.shipment-sidebar{width:218px;flex-shrink:0;background:#1a1a1a;color:#fff;border-radius:10px;padding:18px 12px;position:sticky;top:10px;height:calc(100vh - 20px)}.shipment-brand{color:#fff;text-decoration:none}.shipment-brand strong{font-size:14px;display:block}.shipment-brand small{font-size:11px;color:#aaa;display:block;margin-top:3px}.shipment-sidebar nav p{font-size:10px;color:#a4a1ad;margin:18px 9px 7px;letter-spacing:.06em}.shipment-sidebar nav a{display:flex;align-items:center;gap:10px;padding:11px 10px;border-radius:6px;color:#d1cfd8;text-decoration:none;margin:3px 0;font-weight:500}.shipment-sidebar nav a:hover{background:#303034;color:#fff}.shipment-sidebar nav a.active{background:#6050da;color:#fff}.shipment-main{flex:1;min-width:0;background:#fff;border-radius:10px;min-height:calc(100vh - 20px)}.shipment-page{padding:26px 30px;min-width:0}.breadcrumbs{font-size:12px;color:#706d7c;border-bottom:1px solid var(--shipment-border);padding-bottom:16px;margin-bottom:26px}.breadcrumbs a{color:inherit;text-decoration:none}.breadcrumbs a:hover{color:var(--shipment-purple)}.page-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:28px}.page-heading h1{font-size:25px;line-height:1.3;font-weight:650;letter-spacing:-.5px;margin:0 0 6px}.subtext{color:#777383;font-size:12px;line-height:1.5;margin:3px 0}.heading-actions,.entry-actions,.matrix-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.orange-action{background:#d83e16!important;color:white!important;border-color:#d83e16!important}.orange-action:hover{background:#b43c16!important}.rate-workspace{min-width:0}.rate-workspace h2{font-size:16px;font-weight:650;margin:0}.matrix-toolbar{margin:18px 0 12px}.toolbar-space{flex:1}.matrix-toolbar select,.matrix-pager select{border:1px solid var(--shipment-border);border-radius:6px;background:#fff;font-size:12px;padding:8px;color:#34313e;max-width:100%}.search-control{border:1px solid var(--shipment-border);border-radius:6px;padding:9px 12px;min-width:120px;max-width:270px;flex:1}.matrix-pager{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 12px;color:#777383;font-size:12px}.pager-controls{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.pager-controls label{display:flex;align-items:center;gap:7px}.matrix-pager select{padding:5px 8px}.pager-divider{width:1px;height:22px;background:var(--shipment-border);margin:0 5px}.pager-controls button,.row-actions button{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:#676373;width:27px;height:28px;border-radius:4px}.pager-controls button:hover,.row-actions button:hover{background:#f0edff;color:#5542bd}.pager-controls button:disabled{opacity:.3;cursor:not-allowed}.page-count{min-width:33px;text-align:center;font-variant-numeric:tabular-nums}.matrix-frame{border:1px solid var(--shipment-border);border-radius:7px;overflow:visible}.rate-matrix{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;font-size:12px}.rate-matrix th{background:var(--shipment-header);color:#555360;font-weight:600;font-size:12px;text-align:left;line-height:1.3;padding:12px 8px;border-bottom:1px solid var(--shipment-border);overflow-wrap:anywhere}.rate-matrix th:first-child{border-top-left-radius:7px}.rate-matrix th:last-child{border-top-right-radius:7px}.rate-matrix td{padding:13px 8px;border-bottom:1px solid #ededf2;vertical-align:middle;overflow-wrap:anywhere}.rate-matrix tr:hover td{background:#f8f7fd}.rate-matrix .city-col{width:clamp(86px,13%,155px)}.rate-matrix .method-col{width:76px}.rate-matrix .actions-col{width:64px}.rate-matrix th:nth-child(n+4){text-align:center}.method-tag{display:inline-block;white-space:nowrap;font-weight:600;font-size:10px;padding:3px 4px;border-radius:4px;line-height:1.2}.method-tag.minimum{background:#fff0e5;color:#b43c16}.method-tag.standard{background:#f0edff;color:#5542bd}.price-cell{text-align:center;font-variant-numeric:tabular-nums}.price-value{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;font-weight:550}.fixed-dot{width:6px;height:6px;border-radius:50%;background:#b43c16;display:inline-block;flex-shrink:0}.missing{color:#8c8995}.row-actions{display:flex;justify-content:center;gap:1px}.row-actions button:last-child:hover{color:#b43c16}.matrix-legend{display:flex;align-items:center;gap:20px;flex-wrap:wrap;color:#777383;font-size:12px;margin-top:12px}.matrix-legend span{display:inline-flex;align-items:center;gap:5px}.editor-matrix tr.selected-draft td{background:#f0edff}.editor-matrix tr.selected-draft td:first-child{box-shadow:inset 3px 0 #6050da}.editor-matrix td{padding:12px 6px}.editor-matrix td button[aria-expanded]{border-color:transparent;background:transparent;box-shadow:none;padding-left:4px;font-size:12px}.editor-matrix td button[aria-expanded]:hover{background:#fff}.price-editor{display:flex;flex-direction:column;align-items:center;gap:5px}.price-input{display:flex;align-items:center;gap:2px;min-width:0;justify-content:center;width:100%}.price-input input{width:100%;min-width:0;max-width:78px;padding:4px 2px;background:transparent;text-align:center;border:1px solid transparent;border-radius:4px;font-size:13px;font-weight:500}.price-editor label{display:flex;align-items:center;justify-content:center;gap:4px;font-size:10px;color:#676373;white-space:normal}.price-editor label button{width:13px;height:13px}.range-pair{display:flex;align-items:center;justify-content:center;gap:2px;white-space:nowrap;font-size:11px}.range-number{width:34%;min-width:0;max-width:52px;border:0;border-bottom:1px dotted #a99ce7;background:transparent;color:#42359f;text-align:center;padding:3px 0;font-size:12px;font-variant-numeric:tabular-nums}.price-input input:focus,.range-number:focus{outline:2px solid #6050da;outline-offset:0;background:white}.add-row-anchor{display:block;width:100%;text-align:left;color:#6050da;background:white;border:0;border-bottom:1px solid var(--shipment-border);padding:13px 15px;font-weight:600;font-size:12px}.add-row-anchor:hover{background:#f8f7fd;text-decoration:underline}.entry-actions{justify-content:flex-end;margin-top:18px;padding-top:12px;border-top:1px solid var(--shipment-border)}.entry-actions>.subtext{margin-right:auto}.matrix-error{padding:10px 14px;margin:12px 0;background:#fff0ed;border:1px solid #f4cdc5;color:#a52a16;border-radius:6px}.empty-state{padding:35px;text-align:center;color:#777383}.rate-link{color:#42359f;font-weight:600}.rate-link:hover{text-decoration:underline}.metadata-fields{display:flex;gap:15px;flex-wrap:wrap;margin-bottom:22px}.metadata-fields label{display:flex;flex-direction:column;gap:6px;width:280px;max-width:100%;font-weight:500}.shipment-main .bg-teal-50,.shipment-main .bg-teal-50\/40{background:#f0edff}.shipment-main .text-teal-600,.shipment-main .text-teal-700,.shipment-main .text-teal-800{color:#5542bd}.shipment-main .hover\:bg-teal-500:hover{background:#5143c0}.shipment-main .bg-teal-500,.shipment-main .bg-teal-600{background:#6050da}.shipment-main .hover\:bg-teal-600:hover{background:#5143c0}button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #6050da;outline-offset:2px} @media(max-width:900px){.shipment-sidebar{width:174px}.shipment-page{padding:18px}.shipment-shell{gap:7px;padding:6px}.rate-matrix .city-col{width:90px}}@media(max-width:650px){.shipment-shell{display:block}.shipment-sidebar{width:100%;height:auto;position:static;padding:10px;margin-bottom:8px}.shipment-sidebar nav{display:flex;flex-wrap:wrap;gap:3px}.shipment-sidebar nav p{display:none}.shipment-sidebar nav a{font-size:11px;padding:7px}.shipment-page{padding:12px}.rate-matrix th,.rate-matrix td{padding:8px 3px;font-size:11px}.rate-matrix .city-col{width:21%}.rate-matrix .method-col{width:65px}.rate-matrix .actions-col{width:42px}.row-actions{flex-wrap:wrap}.price-value{gap:2px}.method-tag{font-size:9px;padding:2px}.range-pair{font-size:9px}.range-number{font-size:10px}.price-editor label{font-size:9px}.pager-controls{gap:2px}.matrix-pager{padding:8px 4px}}
+
+
+/* Reference-inspired visual refinement. Business logic and matrix state are unchanged. */
+:root {
+  --background:240 33% 99%;
+  --foreground:240 5% 12%;
+  --primary:250 64% 58%;
+  --primary-foreground:0 0% 100%;
+  --accent:250 60% 96%;
+  --accent-foreground:250 48% 40%;
+  --ring:250 64% 58%;
+  --border:240 11% 88%;
+  --input:240 6% 79%;
+  --muted:240 20% 96%;
+  --muted-foreground:240 5% 42%;
+  --radius:5px;
+  --shipment-purple:#6250da;
+  --shipment-orange:#b43c16;
+  --shipment-header:#f3f4fb;
+  --shipment-border:#e3e3e9;
+  --shipment-workspace:#fafafc;
+  --shipment-control:#c7c7cf;
+  --shipment-sidebar-width:clamp(188px, 16.4vw, 236px);
+  --shipment-gutter:24px;
+}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:13px;line-height:1.4;color:#222225;background:var(--shipment-workspace)}
+.shipment-shell{padding:0;gap:0;min-height:100vh;align-items:stretch;background:var(--shipment-workspace)}
+.shipment-sidebar{width:var(--shipment-sidebar-width);border-radius:0;height:100vh;top:0;padding:0 12px 16px;display:flex;flex-direction:column;background:#1a1a1a;border-right:1px solid #101010}
+.shipment-sidebar-heading{display:flex;align-items:center;gap:8px;flex-shrink:0;min-height:70px;margin:0 -12px 12px;padding:0 12px;border-bottom:1px solid #333333}
+
+.shipment-brand strong{font-size:13px;line-height:1.3;font-weight:600;letter-spacing:0}
+.shipment-brand small{font-size:10px;line-height:1.3;margin-top:2px;color:#b2b2b2}
+.shipment-sidebar nav p{margin:16px 7px 6px;font-size:10px;letter-spacing:.035em;color:#a5a5a5;font-weight:500}
+.shipment-sidebar nav a{padding:7px 8px;gap:9px;margin:2px 0;border-radius:3px;color:#e5e5e5;font-size:12px;font-weight:400;min-height:31px}
+.shipment-sidebar nav a svg{width:15px;height:15px;flex-shrink:0}
+.shipment-sidebar nav a:hover{background:#2d2d2d}
+.shipment-sidebar nav a.active{background:#363636;color:#fff;font-weight:500}
+.shipment-sidebar nav a.active svg{color:#fff}
+.shipment-main{background:var(--shipment-workspace);border-radius:0;min-height:100vh}
+.shipment-page{padding:0 var(--shipment-gutter) 24px;max-width:none;margin:0}
+.breadcrumbs{margin:0 calc(-1 * var(--shipment-gutter));padding:10px var(--shipment-gutter) 0;background:#fff;border-bottom:0;font-size:11px;line-height:18px;color:#66666f}
+.breadcrumbs a:hover{text-decoration:underline;color:#4938b5}
+.page-heading{margin:0 calc(-1 * var(--shipment-gutter)) 23px;padding:11px var(--shipment-gutter) 15px;background:#fff;min-height:63px;border-bottom:1px solid #ededf0;gap:8px}
+.page-heading h1,.shipment-main section h1{font-size:19px;line-height:1.35;font-weight:600;letter-spacing:-.28px;margin:0 0 3px}
+.subtext{font-size:12px;color:#686870;line-height:1.45;margin:3px 0}
+.rate-workspace h2{font-size:14px;font-weight:600;line-height:1.4}
+.heading-actions,.entry-actions,.matrix-toolbar{gap:7px}
+.matrix-toolbar{margin:12px 0 8px}
+.matrix-toolbar>div:first-child h2{margin-bottom:2px}
+.orange-action{background:#d83e16!important;border-color:#d83e16!important;color:#fff!important}
+.orange-action:hover{background:#c83715!important;border-color:#c83715!important}
+.matrix-toolbar select,.matrix-pager select,.search-control{border:1px solid var(--shipment-control);border-radius:3px;background:#fff;color:#33333b;box-shadow:none;font-size:12px;height:32px;padding:5px 9px}
+.matrix-toolbar select{max-width:min(100%,260px)}
+.search-control{max-width:225px;min-width:130px;flex:1;padding:5px 10px 5px 29px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2373737b' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m16 16 4 4'/%3E%3C/svg%3E") 9px center/14px 14px no-repeat}
+.search-control::placeholder{color:#777780}
+.matrix-pager{padding:6px 10px;min-height:39px;color:#66666f;font-size:11px;line-height:1.4}
+.rate-workspace>.matrix-pager{padding-left:0;padding-right:0;min-height:36px}
+.pager-controls{gap:3px}
+.pager-controls label{gap:6px}
+.matrix-pager select{height:27px;padding:3px 7px;font-size:11px;min-width:46px}
+.pager-divider{height:19px;margin:0 4px}
+.pager-controls button,.row-actions button{width:26px;height:28px;border-radius:3px;color:#55545d}
+.pager-controls button:disabled{opacity:.35}
+.row-actions button svg{width:14px;height:14px;stroke-width:1.65}
+.pager-controls button:hover,.row-actions button:hover{background:#f1effb;color:#4b3bb7}
+.matrix-frame{background:#fff;border:1px solid #e3e3e9;border-radius:3px;box-shadow:none}
+.rate-matrix{font-size:12px;line-height:1.4}
+.rate-matrix th{background:#f3f4fb;color:#494951;font-size:11px;line-height:1.35;font-weight:500;padding:7px 8px;border-bottom:1px solid #dedee7;vertical-align:middle}
+.rate-matrix th:first-child{border-top-left-radius:2px}
+.rate-matrix th:last-child{border-top-right-radius:2px}
+.rate-matrix td{padding:4px 8px;height:34px;border-bottom:1px solid #ececf1;color:#26262c;font-size:12px}
+.rate-matrix tr:hover td{background:#f8f7fc}
+.rate-matrix .city-col{width:clamp(88px,14%,160px)}
+.rate-matrix .method-col{width:76px}
+.rate-matrix .actions-col{width:64px}
+.rate-matrix th:nth-child(n+4){text-align:center}
+.method-tag{font-size:10px;font-weight:500;padding:2px 5px;line-height:1.35;border-radius:10px;display:inline-flex;align-items:center;max-width:100%}
+.method-tag.minimum{background:#fbe3d0;color:#a73513}
+.method-tag.standard{background:#eeebff;color:#5040ad}
+.fixed-dot{background:#a73513;width:6px;height:6px}
+.price-value{font-weight:500;gap:5px;white-space:nowrap;flex-wrap:nowrap}
+.missing{color:#767680}
+.matrix-legend{font-size:11px;color:#66666f;margin-top:8px;gap:15px}
+.editor-matrix td{height:54px;padding:6px 5px}
+.editor-matrix tr.selected-draft td{background:#f2effc}
+.editor-matrix tr.selected-draft td:first-child{box-shadow:inset 2px 0 #6250da}
+.editor-matrix tr:focus-visible{outline:2px solid #6250da;outline-offset:-2px}
+.editor-matrix td button[aria-expanded]{font-size:12px;min-height:30px;padding:3px 5px;border-radius:3px}
+.price-editor{gap:3px}
+.price-input input{font-size:12px;font-weight:500;padding:3px 2px;border-radius:2px}
+.price-editor label{font-size:10px;gap:4px;line-height:1.3;color:#595963}
+.price-editor label button{width:13px;height:13px;border-radius:2px}
+.range-pair{font-size:11px;gap:1px}
+.range-number{font-size:11px;padding:2px 0;color:#403399;max-width:47px;border-bottom:1px dotted #9586d9}
+.price-input input:focus,.range-number:focus{outline:1px solid #6250da;background:#fff}
+.add-row-anchor{padding:9px 10px;background:#fff;font-weight:500;color:#5040ad;border-bottom:1px solid #e3e3e9;font-size:12px}
+.entry-actions{margin-top:12px;padding-top:0;border-top:0;gap:7px}
+.metadata-fields{gap:12px;margin-bottom:16px}
+.empty-state{padding:28px;font-size:12px}
+/* Same visual density for existing client and calculator components. */
+.shipment-main>section:not(.shipment-page){padding:20px var(--shipment-gutter);max-width:none}
+.shipment-main>section:not(.shipment-page)>div:first-child{margin-bottom:16px}
+.shipment-main>section:not(.shipment-page) .rounded-xl{border-radius:3px;box-shadow:none}
+.shipment-main>section:not(.shipment-page) table{background:#fff;font-size:12px}
+.shipment-main>section:not(.shipment-page) table th{height:31px;padding:6px 10px;background:#f3f4fb;color:#494951;font-size:11px;font-weight:500}
+.shipment-main>section:not(.shipment-page) table td{padding:5px 10px;font-size:12px}
+.shipment-main>section:not(.shipment-page) table td .text-sm{font-size:12px}
+.shipment-main>section:not(.shipment-page) table td .h-9{height:28px;width:28px}
+.shipment-main>section:not(.shipment-page) table td .h-9 svg{width:14px;height:14px}
+.shipment-main>section:not(.shipment-page) table td .gap-3{gap:8px}
+.shipment-main>section:not(.shipment-page) .shadow-sm{box-shadow:none}
+.shipment-main>section:not(.shipment-page) .text-2xl{font-size:19px}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #6250da;outline-offset:2px}
+@media(max-width:900px){:root{--shipment-gutter:17px;--shipment-sidebar-width:164px}.shipment-sidebar{width:var(--shipment-sidebar-width);padding:0 8px 12px}.shipment-sidebar-heading{margin-inline:-8px;padding-inline:8px}.shipment-shell{padding:0;gap:0}.shipment-page{padding:0 var(--shipment-gutter) 20px}.rate-matrix .city-col{width:90px}}
+@media(max-width:650px){:root{--shipment-gutter:12px}.shipment-shell{display:block}.shipment-sidebar{width:100%;height:auto;position:static;border-right:0;border-bottom:1px solid #333;margin:0;padding:8px}.shipment-sidebar nav{gap:3px}.shipment-sidebar nav a{font-size:11px;padding:6px 8px}.shipment-page{padding:0 var(--shipment-gutter) 16px}.rate-matrix .city-col{width:21%}.rate-matrix .method-col{width:65px}.rate-matrix .actions-col{width:42px}.rate-matrix th,.rate-matrix td{padding:5px 3px;font-size:11px}.method-tag{font-size:9px;padding:2px 3px}.range-pair,.range-number,.price-editor label{font-size:10px}.price-value{gap:2px}.matrix-pager{padding:5px 4px}.pager-controls{gap:1px}.page-heading{margin-bottom:16px}.shipment-main{min-height:calc(100vh - 110px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0.01ms!important;animation-duration:0.01ms!important}}
+
+.client-summary{gap:8px;margin-bottom:16px}.client-summary>div{padding:10px 12px;gap:9px}.client-summary>div>div:first-child{width:28px;height:28px;border-radius:3px}.client-summary>div>div:first-child svg{width:15px;height:15px}.client-summary .text-sm{font-size:11px}.client-summary .text-2xl{font-size:17px;font-weight:600}
+
+/* Keep the same compact header rhythm throughout the workspace. */
+.shipment-main>section:not(.shipment-page){padding-top:0}
+.shipment-main>section:not(.shipment-page)>.workspace-header{margin:0 calc(-1 * var(--shipment-gutter)) 18px;padding:18px var(--shipment-gutter);background:#fff;border-bottom:1px solid #ededf0;min-height:82px;align-items:center;gap:12px}
+.workspace-header .text-sm{font-size:12px}
+.workspace-header .workspace-eyebrow{font-size:11px;font-weight:400;color:#66666f}
+.rate-matrix:not(.editor-matrix) td{padding-top:3px;padding-bottom:3px;height:32px}
+.rate-matrix:not(.editor-matrix) .row-actions button{height:24px}
+.price-input{gap:2px}
+.price-input input{field-sizing:content;width:auto;min-width:4ch;max-width:calc(100% - 14px);padding:3px 4px;text-align:center}
+.range-number{field-sizing:content;width:auto;min-width:2ch;max-width:42%;padding:2px 1px}
+.price-input input:hover,.range-number:hover{background:#fff;border-radius:2px}
+@media(max-width:650px){.shipment-main>section:not(.shipment-page)>.workspace-header{min-height:66px;padding-top:13px;padding-bottom:13px}.rate-matrix:not(.editor-matrix) .row-actions button{width:20px}.range-pair{gap:1px}}
+
+/* Shared dashboard summaries and accessible field validation. */
+.summary-grid{display:grid;grid-template-columns:repeat(var(--summary-count,3),minmax(0,1fr));gap:12px;margin:0 0 18px;max-width:100%}
+.summary-card{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;min-width:0;min-height:105px;padding:12px 14px;background:#fff;border:1px solid #e3e3e9;border-radius:4px;text-align:left;color:#24232a;gap:6px;box-shadow:none}
+.summary-top{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#555360;font-size:12px;font-weight:500;line-height:1.4}
+.summary-top svg{color:#6250da;flex-shrink:0}.summary-value{display:block;font-size:27px;line-height:1.16;font-weight:600;letter-spacing:-.4px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.summary-description{font-size:11px;line-height:1.4;color:#686870;overflow-wrap:anywhere}
+.summary-card.purple .summary-value,.summary-card.purple svg{color:#5040ad}.summary-card.orange .summary-value,.summary-card.orange svg{color:#a73513}.summary-card[aria-pressed]{cursor:pointer}.summary-card[aria-pressed]:hover{border-color:#9586d9;background:#faf9ff}.summary-card[aria-pressed=true]{border-color:#6250da;background:#f5f2ff}.summary-card.orange[aria-pressed=true]{border-color:#a73513;background:#fff7ef}
+.overview-matrix .overview-count{width:80px}.overview-matrix .overview-weight,.overview-matrix .overview-date{width:130px}.overview-matrix .overview-client{width:22%}.overview-matrix th:nth-child(n),.overview-matrix td{text-align:left}.overview-matrix th:last-child{text-align:center}.overview-matrix td{font-variant-numeric:tabular-nums}.metadata-control{display:flex;flex-direction:column;gap:4px;width:260px;max-width:100%}
+.field-error{display:block;text-align:left;color:#b42318;font-size:11px;font-weight:400;line-height:1.4;white-space:normal;overflow-wrap:anywhere;width:100%;margin-top:3px}
+.shipment-main [aria-invalid=true]{border:1px solid #b42318!important;box-shadow:none!important;border-radius:3px}.shipment-main [aria-invalid=true]:focus-visible{outline:2px solid #6250da;outline-offset:2px}.editor-matrix td:has(.field-error),.editor-matrix th:has(.field-error){vertical-align:top}.price-editor .field-error{align-self:stretch}.range-editor{min-width:0}.range-part{display:flex;gap:1px;align-items:center;min-width:0;flex:1}.range-part .range-number{max-width:100%;min-width:0;width:100%;field-sizing:fixed}.range-pair{width:100%;min-width:0}.range-editor .field-error{max-width:100%}
+@media(max-width:1050px){.summary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-matrix .overview-count{width:58px}.overview-matrix .overview-weight,.overview-matrix .overview-date{width:105px}}
+@media(max-width:650px){.summary-grid{grid-template-columns:1fr;gap:8px}.summary-card{min-height:85px;padding:10px 12px}.summary-value{font-size:23px}.overview-matrix .overview-count{width:40px}.overview-matrix .overview-weight,.overview-matrix .overview-date{width:76px}.overview-matrix .overview-client{width:19%}}
+.bracket-action{display:flex;flex-direction:column;align-self:flex-start;max-width:180px}.bracket-action .field-error{max-width:180px}
+
+/* Inline editing of rate details: keep the title in its original heading position. */
+.rate-detail-heading .rate-heading-copy{flex:1 1 300px;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.rate-detail-heading .heading-actions{flex-shrink:0;align-self:flex-start}
+.rate-detail-heading .editable-rate-title{margin:0 0 3px}
+.rate-detail-heading .rate-title-input{display:block;width:min(100%,520px);height:auto;min-height:30px;padding:2px 5px;font-family:inherit;font-size:19px;font-weight:600;line-height:1.35;letter-spacing:-.28px;color:#24232a;border-radius:3px}
+.rate-detail-heading .rate-heading-client{display:flex;flex-direction:column;gap:3px;max-width:280px;margin-top:7px}
+.rate-detail-heading .rate-heading-client .subtext{margin:0}
+@media(max-width:650px){.rate-detail-heading .rate-heading-copy{flex-basis:100%}.rate-detail-heading .heading-actions{margin-left:auto}}
+
+/* Align both break-weight controls on the same top edge, including inline errors. */
+.matrix-toolbar .bracket-actions{display:flex;align-items:flex-start;justify-content:flex-end;gap:7px;flex-wrap:wrap;max-width:100%;min-width:0}
+.matrix-toolbar .bracket-actions>button,.matrix-toolbar .bracket-action>button{height:32px;min-height:32px;flex-shrink:0;align-self:flex-start}
+.matrix-toolbar .bracket-action{align-self:flex-start;max-width:100%;min-width:0}
+.matrix-toolbar .bracket-action .field-error{max-width:150px}
+@media(max-width:650px){.matrix-toolbar .bracket-actions{width:100%;justify-content:flex-end}}
+
+/* UI/UX Studio shared semantic radii and motion. Dense table cells remain square. */
+:root{--radius-control:8px;--radius-menu:10px;--radius-card:12px;--radius-dialog:16px;--radius-check:4px;--radius:var(--radius-control);--motion-fast:140ms;--motion-menu:180ms;--motion-panel:220ms;--motion-ease:cubic-bezier(.2,.65,.3,1);--ui-error:#b42318;--ui-focus:#6250da}
+.app-button,.app-control,.shipment-sidebar nav a,.row-actions button,.pager-controls button,.search-control,.matrix-toolbar select,.matrix-pager select,.rate-link,.add-row-anchor{transition:background-color var(--motion-fast) var(--motion-ease),border-color var(--motion-fast) var(--motion-ease),color var(--motion-fast) var(--motion-ease),box-shadow var(--motion-fast) var(--motion-ease)}
+.shipment-sidebar nav a,.brand-icon,.matrix-toolbar select,.matrix-pager select,.search-control,.pager-controls button,.row-actions button,.editor-matrix td button[aria-expanded],.price-input input,.rate-detail-heading .rate-title-input{border-radius:var(--radius-control)}
+.matrix-frame,.summary-card,.shipment-main>section:not(.shipment-page) .rounded-xl{border-radius:var(--radius-card)}
+.rate-matrix th:first-child{border-top-left-radius:calc(var(--radius-card) - 1px)}.rate-matrix th:last-child{border-top-right-radius:calc(var(--radius-card) - 1px)}
+.matrix-frame>.matrix-pager:last-child,.matrix-frame>.add-row-anchor:last-child{border-bottom-left-radius:var(--radius-card);border-bottom-right-radius:var(--radius-card)}
+.summary-card[aria-pressed]{transition:background-color 200ms var(--motion-ease),border-color 200ms var(--motion-ease),box-shadow 200ms var(--motion-ease)}
+.summary-card[aria-pressed]:hover{box-shadow:0 2px 7px #24232a0d}
+.method-tag{border-radius:999px}.price-editor label button{border-radius:var(--radius-check)}
+.matrix-toolbar .bracket-actions,.heading-actions,.entry-actions{gap:8px}
+.app-menu{animation:shipment-menu-in var(--motion-menu) var(--motion-ease)}
+@keyframes shipment-menu-in{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}
+.app-modal{box-sizing:border-box;margin:auto;width:min(calc(100% - 32px),460px);max-height:calc(100dvh - 32px);overflow:auto;border:1px solid var(--shipment-border);border-radius:var(--radius-dialog);background:#fff;color:#24232a;padding:0;box-shadow:0 16px 48px #17152226;animation:shipment-modal-in var(--motion-panel) var(--motion-ease)}
+.app-modal::backdrop{background:#17152266;animation:shipment-backdrop-in var(--motion-panel) ease-out}
+.app-modal-header{padding:24px 24px 16px}.app-modal-header h2{font-size:17px;line-height:1.4;font-weight:600;margin:0}.app-modal-header p{font-size:13px;line-height:1.55;color:#686870;margin:8px 0 0;overflow-wrap:anywhere}
+.app-modal-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;padding:16px 24px;border-top:1px solid var(--shipment-border)}.app-modal-actions button{min-height:36px;height:auto;padding:8px 12px;white-space:normal}.app-modal-body{padding:0 24px 24px}.app-form-modal{width:min(calc(100% - 32px),1000px)}.app-modal-error{color:var(--ui-error);margin:0 24px 16px;font-size:12px}
+@keyframes shipment-modal-in{from{opacity:0;transform:translateY(6px) scale(.99)}to{opacity:1;transform:none}}@keyframes shipment-backdrop-in{from{opacity:0}to{opacity:1}}
+.shipment-main [aria-invalid=true],.app-modal [aria-invalid=true]{border:1px solid var(--ui-error)!important;box-shadow:none!important;border-radius:var(--radius-control)}
+:where(button,a,input,select,textarea,[tabindex]):focus-visible{outline:2px solid var(--ui-focus);outline-offset:2px}.field-error{color:var(--ui-error)}
+@media(max-width:650px){.app-modal-header{padding:20px 16px 12px}.app-modal-actions{padding:12px 16px}.app-modal-body{padding:0 16px 16px}.app-modal-actions button{min-height:40px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Creation uses the same inline title and client controls as detail editing. */
+.rate-create-heading .rate-create-label{font-size:11px;font-weight:500;color:#555360;margin:0 0 6px}
+.rate-create-heading .rate-title-input::placeholder{color:#686870;opacity:1}
+
+/* Client forms: flat, two-column administrative sections. */
+.client-editor-body,.client-editor .entry-actions{max-width:960px;min-width:0}
+.client-form-section{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--shipment-border)}
+.client-form-section:first-child{padding-top:0}
+.client-section-copy h2{font-size:14px;font-weight:600;line-height:1.45;margin:0 0 4px}
+.client-section-copy .subtext{max-width:240px;margin:0}
+.client-editor-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;min-width:0}
+.client-editor-field{display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:0}
+.client-editor-field label{font-size:12px;font-weight:500;color:inherit}
+.client-editor-field input{height:36px;min-width:0;width:100%;border-radius:var(--radius-control,8px)}
+.client-address-input{width:100%;min-width:0;min-height:88px;resize:vertical;padding:8px 12px;font:inherit;font-size:12px;line-height:1.5;background:#fff;border:1px solid var(--shipment-control);border-radius:var(--radius-control,8px)}
+.client-address-input::placeholder{color:#686870}
+.client-editor-wide{grid-column:1/-1}
+.client-editor-fields>.subtext{margin:0}
+.client-editor .entry-actions{margin-top:16px;justify-content:flex-end}
+.client-editor .entry-actions button{min-height:36px}
+@media(max-width:900px){.client-form-section{grid-template-columns:minmax(0,1fr);gap:12px}.client-section-copy .subtext{max-width:none}}
+@media(max-width:650px){.client-editor-fields{grid-template-columns:minmax(0,1fr)}.client-form-section{padding:20px 0}}
+
+/* Assign an existing, adjacent weight bracket directly to a draft route. */
+.editor-matrix .assign-bracket{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border:1px dashed #aaa0d4;border-radius:var(--radius-control,8px);background:#f7f5ff;color:#5542bd;cursor:pointer;transition:background-color 140ms ease,border-color 140ms ease,color 140ms ease;vertical-align:middle}
+.editor-matrix .assign-bracket:hover{background:#eee9ff;border-color:#6250da;color:#4431a9}
+.editor-matrix .assign-bracket:focus-visible{outline:2px solid var(--ui-focus,#6250da);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.editor-matrix .assign-bracket{transition:none}}
+
+/* Compact break-weight toolbar: one labelled, segmented action group. */
+.matrix-toolbar .bracket-group{flex-direction:column;align-items:flex-end;gap:4px}
+.bracket-group-line{display:flex;align-items:center;justify-content:flex-end;gap:8px;max-width:100%;flex-wrap:wrap}
+.bracket-group-line>span{font-size:12px;font-weight:500;color:#555360}
+.bracket-segment{display:inline-flex;align-items:stretch;border:1px solid var(--shipment-control,#d1d1da);border-radius:var(--radius-control,8px);background:#fff}
+.bracket-segment>button{display:inline-flex;align-items:center;justify-content:center;width:34px;height:32px;padding:0;background:transparent;color:#34313e;border:0;cursor:pointer;transition:background-color var(--motion-fast,140ms) ease,color var(--motion-fast,140ms) ease}
+.bracket-segment>button:first-child{border-radius:7px 0 0 7px;border-right:1px solid var(--shipment-control,#d1d1da)}
+.bracket-segment>button:last-child{border-radius:0 7px 7px 0}
+.bracket-segment>button:not(:disabled):hover{background:#f0edff;color:#5542bd}
+.bracket-segment>button:disabled{opacity:.4;cursor:not-allowed}
+.bracket-segment>button:focus-visible{position:relative;z-index:1;outline:2px solid var(--ui-focus,#6250da);outline-offset:2px}
+.bracket-group>.field-error{max-width:190px;text-align:left}
+@media(prefers-reduced-motion:reduce){.bracket-segment>button{transition:none}}
+
+/* Freight configuration and calculator */
+.rate-config-fields{display:grid;gap:16px;padding:16px 0;max-width:860px;width:100%}.charge-code-preview{display:grid;gap:4px;padding:12px 16px;border:1px solid #d9d2f1;background:#f3f0fc;border-radius:var(--radius-control);overflow-wrap:anywhere}.charge-code-preview strong{color:#5040ad}.calculator-page form{display:grid;gap:24px}.calculator-mode-section{display:grid;gap:10px}.calculator-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.freight-mode-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:90px;padding:12px;border:1px solid #dddde5;border-radius:var(--radius-card,12px);background:white;color:#555360;font-size:13px;font-weight:500;transition:background-color 150ms ease-out,border-color 150ms ease-out,color 150ms ease-out}.freight-mode-card:hover,.freight-mode-card.is-selected{background:#f3f0fc;border-color:#6250da;color:#5040ad}.freight-mode-card.is-selected{box-shadow:inset 0 0 0 1px #6250da}.calculator-modes[aria-invalid=true]{outline:1px solid #b42318;border-radius:12px}.freight-mode-card:focus-visible{outline:2px solid #6250da;outline-offset:3px}.calculator-layout{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;align-items:start}.calculator-input-panel,.calculator-result{min-width:0;padding:20px;background:white;border:1px solid #dddde5;border-radius:var(--radius-card,12px);display:grid;gap:20px}.calculator-input-panel section{display:grid;gap:12px;padding-bottom:20px;border-bottom:1px solid #e5e5eb}.calculator-page h2{font-size:15px;font-weight:600}.calculator-rate-type{display:flex;gap:16px;flex-wrap:wrap}.calculator-rate-type legend{font-size:13px;margin-bottom:8px;font-weight:500}.calculator-rate-type label{display:flex;align-items:center;gap:6px;font-size:13px}.calculator-rate-type input{accent-color:#6250da}.calculator-meta{display:grid;gap:8px;padding:12px;background:#f5f4f8;border-radius:8px}.calculator-meta div,.calculator-summary div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.calculator-meta dt,.calculator-summary dt{font-size:12px;color:#666670}.calculator-meta dd,.calculator-summary dd{font-size:13px;font-weight:500;text-align:right;overflow-wrap:anywhere;min-width:0}.calculator-measurements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;font-size:13px;font-weight:500}.calculator-actions{display:grid;gap:8px}.calculator-actions button{width:100%}.calculator-result{position:sticky;top:16px}.calculator-result>div:first-child svg{color:#6250da}.calculator-empty{min-height:245px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}.calculator-empty>div{padding:16px;background:#f0edfc;border-radius:16px;color:#6250da}.calculator-total{display:grid;gap:6px;background:#f0edfc;padding:16px;border-radius:8px;color:#5040ad}.calculator-total span{font-size:12px}.calculator-total strong{font-size:clamp(24px,3vw,34px);line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.calculator-summary{display:grid;gap:10px}.calculator-breakdown{display:grid;gap:12px;border-top:1px solid #e5e5eb;padding-top:16px}.calculator-breakdown h3{font-size:13px;font-weight:600}.calculator-breakdown details{font-size:12px;background:#f7f7fa;border-radius:8px;padding:10px}.calculator-breakdown summary{cursor:pointer}.calculator-breakdown details p{margin-top:8px}.calculator-page .app-control{min-height:36px}@media(max-width:1000px){.calculator-layout{grid-template-columns:1fr}.calculator-result{position:static}}@media(max-width:480px){.calculator-modes{gap:6px}.freight-mode-card{min-height:80px;padding:8px;font-size:11px}.calculator-input-panel,.calculator-result{padding:14px}.calculator-measurements{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.freight-mode-card{transition:none}}
+
+/* Shared freight-mode radio cards (rate forms and calculator). */
+.freight-mode-selector{min-width:0;border:0;padding:0;margin:0;display:grid;gap:8px}
+.freight-mode-selector legend{padding:0;margin-bottom:8px}
+.freight-mode-selector .freight-mode-card{position:relative;align-items:stretch;justify-content:space-between;cursor:pointer;min-width:0;min-height:90px;padding:12px;text-align:left;gap:10px;transition:background-color 180ms ease,border-color 180ms ease,color 180ms ease,box-shadow 180ms ease}
+.freight-mode-card-top{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.freight-mode-indicator{flex-shrink:0;color:#a1a1aa}
+.freight-mode-card.is-selected .freight-mode-indicator{color:#5542bd}
+.freight-mode-radio{position:absolute;width:1px;height:1px;opacity:0;inset:0;pointer-events:none}
+.freight-mode-card:focus-within{outline:2px solid #5542bd;outline-offset:3px}
+.freight-mode-selector .calculator-modes.has-error .freight-mode-card{border-color:#b42318}
+@media(max-width:480px){.freight-mode-selector .freight-mode-card{padding:8px;min-height:80px;font-size:11px}.freight-mode-card-top>svg:first-child{width:23px;height:23px}.freight-mode-indicator{width:13px;height:13px}}
+@media(prefers-reduced-motion:reduce){.freight-mode-selector .freight-mode-card{transition:none}}
+
+/* Compact rate configuration: keep controls readable and pair related fields. */
+.rate-config-fields{gap:8px;padding:8px 0;max-width:1100px}.rate-config-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}.rate-config-fields .app-control{min-height:38px}.rate-config-fields .freight-mode-card{min-height:54px;flex-direction:row;align-items:center;justify-content:center;gap:8px;padding:8px}.rate-config-fields .freight-mode-card-top{gap:6px}.rate-config-fields .freight-mode-card-top>svg:first-child{width:22px;height:22px}.rate-config-fields .freight-mode-indicator{width:14px;height:14px}.rate-config-fields .charge-code-preview{padding:8px 12px;min-width:0;align-self:end}.rate-config-fields .charge-code-preview strong{font-size:14px;letter-spacing:0;overflow-wrap:anywhere}.rate-readonly{display:flex;align-items:center;min-height:38px;padding:0 10px;border:1px solid #dddde5;border-radius:8px;background:#f5f4f8;font-size:13px}@media(max-width:640px){.rate-config-pair{grid-template-columns:1fr}.rate-config-fields .freight-mode-card{flex-direction:column;min-height:68px;gap:4px}}
+
+/* Rate configuration base: all core settings visible without accordions. */
+.rate-config-fields{display:grid;grid-template-columns:minmax(0,1fr);gap:10px 20px;padding:0;max-width:1200px;align-items:start}
+.rate-autofill-bar{grid-column:1/-1;min-height:32px}
+.rate-autofill-bar .subtext{margin:0}
+.rate-compact-section{display:grid;gap:7px;min-width:0;padding:10px 0;border-top:1px solid var(--shipment-border)}
+.rate-compact-section>div:first-child .subtext{margin:1px 0 0}
+.rate-compact-section-fields{display:grid;gap:8px;min-width:0}
+.rate-compact-section-fields .subtext{margin:0;line-height:1.35}
+.rate-config-fields .rate-config-pair{gap:8px 12px}
+.rate-config-fields .app-control,.rate-readonly{min-height:36px}
+.rate-config-fields .freight-mode-selector{gap:3px}
+.rate-config-fields .freight-mode-selector legend{margin-bottom:4px}
+.rate-config-fields .calculator-modes{gap:6px}
+.rate-config-fields .freight-mode-selector .freight-mode-card{min-height:44px;padding:6px;flex-direction:row;justify-content:center;align-items:center;gap:5px;font-size:12px}
+.rate-config-fields .freight-mode-card-top{gap:3px}
+.rate-config-fields .freight-mode-card-top>svg:first-child{width:19px;height:19px}
+.rate-config-fields .freight-mode-indicator{width:12px;height:12px}
+.rate-compact-inline{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.rate-config-fields .charge-code-preview{padding:6px 10px;align-self:stretch;align-content:center}
+.rate-create-configuring>.page-heading{margin-bottom:8px}
+.rate-create-configuring>.rate-heading-client,.rate-detail-editing .rate-heading-client{display:grid;gap:4px;max-width:420px;margin:0 0 6px}
+.rate-detail-editing{display:block}
+.rate-detail-editing .rate-heading-copy{max-width:1200px}
+.rate-detail-editing .heading-actions{justify-content:flex-end;margin-top:10px}
+.rate-create-configuring>.entry-actions{max-width:1200px;margin-top:8px}
+@media(max-width:640px){.rate-config-fields .freight-mode-selector .freight-mode-card{flex-direction:column;min-height:64px}.rate-config-fields .rate-config-pair{grid-template-columns:1fr}}
+
+/* Full-width, readable form grid; deliberately scoped away from rate matrices. */
+.rate-config-fields{grid-template-columns:minmax(0,1fr);grid-template-areas:none;gap:4px;max-width:1200px;padding:0}
+.rate-config-fields>.rate-autofill-bar,.rate-config-fields>.rate-compact-section:nth-of-type(n){grid-area:auto}
+.rate-config-fields>.rate-compact-section{padding:10px 0;gap:8px}
+.form-section-heading{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;line-height:1.4;margin:0}
+.form-section-heading>svg{color:#5542bd;flex:none}.form-currency{margin-left:auto;font-weight:400}
+.rate-config-fields .rate-compact-section-fields{gap:8px}
+.rate-config-fields .rate-config-pair,.rate-config-fields>.rate-compact-section:nth-of-type(4) .rate-config-pair{max-width:none;gap:10px 16px}
+.rate-freight-row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;align-items:start}
+.rate-config-fields .app-control,.rate-config-fields .rate-readonly,.rate-config-fields .charge-code-preview{min-height:40px;font-size:13px}
+.rate-config-fields .freight-mode-selector legend{margin-bottom:6px}.rate-config-fields .freight-mode-selector .freight-mode-card{min-height:40px;gap:6px;font-size:13px}
+.rate-code-field{display:grid;gap:6px;min-width:0}.rate-config-fields .charge-code-preview{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 10px}.rate-code-copy{display:grid;place-items:center;min-width:28px;min-height:28px;border-radius:6px;color:#5542bd}.rate-code-copy:hover{background:#e7e1f8}.rate-code-copy:focus-visible{outline:2px solid #5542bd;outline-offset:2px}.rate-code-copy:disabled{opacity:.45;cursor:not-allowed}
+.rate-create-configuring>.rate-heading-client,.rate-detail-editing .rate-heading-client{max-width:1200px;width:100%;margin-bottom:4px}.rate-create-configuring>.rate-heading-client .app-control,.rate-detail-editing .rate-heading-client .app-control{min-height:40px;font-size:13px}
+.client-editor .client-form-section{grid-template-columns:minmax(0,1fr);gap:8px;padding:12px 0}.client-editor .client-form-section:first-child{padding-top:0}.client-editor .client-editor-fields{gap:10px 16px}.client-editor .client-editor-field label{font-size:13px}.client-editor .client-editor-field input{height:40px;font-size:13px}.client-editor .client-address-input{min-height:64px;font-size:13px}
+.calculator-page form{gap:14px}.calculator-page .calculator-input-panel{gap:12px;padding:16px}.calculator-page .calculator-input-panel section{gap:10px;padding-bottom:12px}.calculator-page .calculator-field-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}.calculator-page .calculator-input-panel .app-control{min-height:40px;font-size:13px}.calculator-page .freight-mode-selector .freight-mode-card{min-height:48px;flex-direction:row;align-items:center;justify-content:center;gap:8px;padding:8px}.calculator-page .freight-mode-card-top>svg:first-child{width:22px;height:22px}.calculator-page .calculator-actions{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+@media(max-width:900px){.rate-freight-row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.rate-config-fields .rate-config-pair,.calculator-page .calculator-field-pair,.calculator-page .calculator-actions{grid-template-columns:minmax(0,1fr)}.rate-config-fields .freight-mode-selector .freight-mode-card,.calculator-page .freight-mode-selector .freight-mode-card{flex-direction:column;min-height:64px;font-size:11px}.form-section-heading{flex-wrap:wrap}}
+
+/* Workspace form refinement: comfortable spacing without changing table density. */
+.rate-form-surface,.client-editor-body{
+  --form-section-gap:18px;--form-field-gap:16px;--form-control-height:42px;
+  width:100%;max-width:1200px;min-width:0;margin:0 auto;background:#fff;
+  border:1px solid var(--shipment-border);border-radius:12px;padding:20px 24px;
+  box-shadow:0 2px 8px rgb(36 35 42 / 3%);
+}
+.rate-create-configuring>.page-heading{margin-bottom:20px}
+.rate-form-surface .rate-config-fields{max-width:none;gap:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:none;padding:0}
+.rate-form-surface .rate-heading-client{display:grid;gap:8px;width:100%;max-width:none;margin:0 0 16px}
+.rate-client-label{font-size:13px;font-weight:500;color:#33323b}
+.rate-form-surface .rate-autofill-bar{min-height:0;padding-bottom:12px;gap:12px}
+.rate-form-surface .rate-compact-section{padding:var(--form-section-gap) 0;gap:12px;border-top:1px solid var(--shipment-border)}
+.rate-form-surface .rate-compact-section:last-child{padding-bottom:0}
+.rate-form-surface .form-section-heading{font-size:15px;line-height:1.45;gap:9px;color:#292831}
+.rate-form-surface .rate-compact-section-fields{gap:12px}
+.rate-form-surface .rate-config-pair,.rate-form-surface .rate-compact-section:nth-of-type(4) .rate-config-pair{gap:var(--form-field-gap) 20px;max-width:none;align-items:start}
+.rate-form-surface .rate-freight-row{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;align-items:start}
+.rate-form-surface .app-control,.rate-form-surface .rate-readonly,.rate-form-surface .charge-code-preview{min-height:var(--form-control-height);font-size:13px}
+.rate-form-surface .text-sm.font-medium,.rate-form-surface .rate-client-label{font-size:13px;line-height:20px}
+.rate-form-surface .freight-mode-selector legend{margin-bottom:6px}
+.rate-form-surface .freight-mode-selector .freight-mode-card{min-height:42px;padding:7px 8px;gap:7px;border-radius:8px}
+.rate-form-surface .calculator-modes{gap:8px}
+.rate-form-surface .rate-config-fields .charge-code-preview{padding:4px 12px}
+.rate-form-surface .charge-code-preview strong{font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.rate-form-surface .rate-compact-inline{padding:4px 0;gap:12px}
+.rate-form-surface .entry-actions{display:flex;justify-content:flex-end;gap:10px;margin:18px 0 0;padding-top:16px;border-top:1px solid var(--shipment-border)}
+.rate-detail-heading.rate-detail-editing{margin:0 0 24px;padding:0;border:0;background:transparent}
+.rate-detail-editing .rate-heading-copy{max-width:1200px;margin:0 auto}
+.rate-detail-editing .rate-heading-copy>h1{margin-bottom:16px}
+.rate-detail-editing .rate-heading-copy>.subtext{margin:12px 0 0}
+.rate-detail-editing .heading-actions{max-width:1200px;margin:16px auto 0;gap:10px}
+.client-editor-body{max-width:1100px}
+.client-editor .client-form-section{gap:12px;padding:18px 0}
+.client-editor .client-form-section:last-child{border-bottom:0;padding-bottom:0}
+.client-editor .client-editor-fields{gap:16px 20px}
+.client-editor .client-editor-field{gap:8px}
+.client-editor .client-editor-field input{height:42px}
+.client-editor .client-address-input{min-height:76px}
+.client-editor .entry-actions{max-width:1100px;margin:18px auto 0;gap:10px}
+.calculator-page form{gap:20px}
+.calculator-page .calculator-input-panel{padding:20px;gap:18px}
+.calculator-page .calculator-input-panel section{gap:14px;padding-bottom:18px}
+.calculator-page .calculator-field-pair{gap:16px}
+.calculator-page .calculator-input-panel .app-control{min-height:42px}
+.calculator-page .calculator-actions{gap:12px}
+/* Use actual available form width rather than only viewport width. */
+.rate-form-surface{container-type:inline-size}
+@container (max-width:660px){.rate-form-surface .rate-freight-row{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:460px){.rate-form-surface .rate-config-pair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:650px){
+ .rate-form-surface,.client-editor-body{padding:16px;--form-section-gap:16px}
+ .rate-form-surface .rate-freight-row,.rate-form-surface .rate-config-pair{grid-template-columns:minmax(0,1fr)}
+ .rate-form-surface .freight-mode-selector .freight-mode-card{min-height:52px;flex-direction:column;gap:4px}
+ .calculator-page .calculator-input-panel{padding:16px}
+}
+/* Collapsible sidebar: desktop icon rail, mobile disclosure. */
+.shipment-sidebar{transition:width 220ms cubic-bezier(.2,.7,.2,1);overflow-y:auto;overflow-x:hidden}
+.shipment-sidebar .sidebar-toggle{display:grid;place-items:center;flex:none;width:44px;height:44px;border:1px solid #45454b;border-radius:8px;background:#29292e;color:#f0f0f4;cursor:pointer;transition:background-color 150ms ease}
+.shipment-sidebar .sidebar-toggle:hover{background:#303037;color:white}
+.shipment-sidebar .sidebar-toggle:focus-visible{outline:2px solid #c4b5fd;outline-offset:-3px}
+.shipment-sidebar nav[hidden]{display:none}
+.shipment-sidebar nav{display:block}
+.shipment-sidebar nav a{min-height:38px;gap:10px;border-radius:8px;white-space:nowrap}
+.shipment-sidebar nav a svg{width:18px;height:18px}
+.shipment-brand{min-width:0}
+
+@media(min-width:651px){
+ .sidebar-collapsed .shipment-sidebar{width:64px;padding:0 8px 12px}
+ .sidebar-collapsed .shipment-sidebar-heading{margin-inline:-8px;padding-inline:0;justify-content:center}
+ .sidebar-collapsed .shipment-brand,.sidebar-collapsed .sidebar-link-label,.sidebar-collapsed .sidebar-group>p{display:none}
+ .sidebar-collapsed .shipment-sidebar nav a{justify-content:center;padding:10px 0;min-height:42px}
+ .sidebar-collapsed .sidebar-group{padding:8px 0}
+ .sidebar-collapsed .sidebar-group+.sidebar-group{border-top:1px solid #393939}
+}
+@media(max-width:650px){
+ .shipment-sidebar{display:flex;gap:8px;transition:none}
+ .shipment-sidebar-heading{min-height:44px;margin:0;padding:0;border:0}
+ .shipment-sidebar .sidebar-group{display:flex;flex-wrap:wrap;gap:4px}
+ .shipment-sidebar .sidebar-group>p{display:none}
+ .sidebar-collapsed .shipment-sidebar nav{display:none}
+}
+@media(prefers-reduced-motion:reduce){.shipment-sidebar,.shipment-sidebar .sidebar-toggle{transition:none}}
+
+/* Form-only page hierarchy; keep the existing list and matrix headers unchanged. */
+.rate-create-configuring>.page-heading h1,.client-editor .page-heading h1,.rate-detail-editing .rate-heading-copy>h1{font-size:24px;line-height:1.3;letter-spacing:-.4px}
+.rate-create-configuring>.page-heading .subtext,.client-editor .page-heading .subtext{margin-top:5px;font-size:13px}
+.rate-workspace .rate-form-surface .form-section-heading,.client-editor .client-section-copy h2{font-size:15px;font-weight:600;line-height:1.45}
+.rate-form-surface .rate-heading-client .app-control{min-height:42px}
+.rate-form-surface .freight-mode-card-top>svg:first-child{width:20px;height:20px}
+.rate-form-surface .freight-mode-indicator{width:14px;height:14px}
+@media(min-width:651px) and (max-width:900px){.shipment-shell:not(.sidebar-collapsed) .shipment-sidebar{width:188px}}
+
+/* One-glance forms: use horizontal space, not tiny type or hidden settings. */
+.rate-form-surface{--form-control-height:40px;padding:16px 24px;max-width:1320px}
+.rate-form-surface .rate-form-topline{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:end;grid-area:top;padding-bottom:12px}
+.rate-form-surface .rate-form-topline .rate-heading-client{margin:0;gap:6px;max-width:560px}
+.rate-form-surface .rate-form-topline .rate-autofill-bar{grid-column:2;padding:0;align-self:end;max-width:360px}
+.rate-form-surface .rate-config-fields{grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "freight" "pricing" "identification" "validity";gap:0}
+.rate-form-surface .rate-config-fields>.rate-section-freight-information{grid-area:freight}
+.rate-form-surface .rate-config-fields>.rate-section-pricing-configuration{grid-area:pricing}
+.rate-form-surface .rate-config-fields>.rate-section-rate-identification{grid-area:identification}
+.rate-form-surface .rate-config-fields>.rate-section-rate-validity{grid-area:validity}
+.rate-form-surface .rate-compact-section{align-content:start;padding:16px 0;gap:12px}
+.rate-form-surface .rate-compact-section-fields{gap:12px}
+.rate-form-surface .rate-config-pair{gap:12px 16px}
+.rate-form-surface .entry-actions{margin-top:12px;padding-top:12px}
+.rate-create-configuring>.page-heading{margin-bottom:14px}
+.rate-detail-editing .rate-heading-copy{max-width:1320px}
+.rate-detail-editing .heading-actions{max-width:1320px;margin-top:12px}
+@container (min-width:840px){
+ .rate-form-surface .rate-config-fields{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);grid-template-areas:"top top" "freight pricing" "identification pricing" "validity validity";column-gap:28px;row-gap:0;align-items:start}
+ .rate-form-surface .rate-config-fields>.rate-compact-section{padding:14px 0;gap:10px}
+ .rate-form-surface .rate-freight-row{grid-template-columns:minmax(0,1fr);gap:12px}
+ .rate-form-surface .rate-config-fields>.rate-section-pricing-configuration{padding-left:24px;border-left:1px solid var(--shipment-border);align-self:stretch}
+ .rate-form-surface .rate-compact-section:nth-of-type(4){padding-bottom:0}
+ .rate-form-surface .rate-compact-section:nth-of-type(4) .rate-config-pair{max-width:none}
+ .rate-form-surface .rate-config-fields .rate-config-pair{gap:12px 16px}
+ .rate-form-surface .rate-config-fields .charge-code-preview strong{font-size:13px}
+}
+@container (max-width:520px){
+ .rate-form-surface .rate-form-topline{grid-template-columns:minmax(0,1fr)}
+ .rate-form-surface .rate-form-topline .rate-autofill-bar{grid-column:1;max-width:none}
+}
+/* Calculator: keep input and result side by side and reduce repeated vertical rows. */
+.calculator-page form{gap:14px}
+.calculator-page .calculator-input-panel{padding:18px 20px;gap:14px}
+.calculator-page .calculator-input-panel section{gap:12px;padding-bottom:14px}
+.calculator-page .calculator-meta{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:10px 12px}
+.calculator-page .calculator-meta div{display:grid;gap:4px;align-content:start}
+.calculator-page .calculator-meta dd{text-align:left}
+.calculator-page .calculator-input-panel .app-control{min-height:40px}
+.calculator-page .calculator-field-pair,.calculator-page .calculator-measurements{gap:12px 16px}
+.client-editor .client-form-section{padding:16px 0;gap:12px}
+.client-editor .client-editor-fields{gap:12px 20px}
+@media(min-width:1100px){.client-editor .client-editor-wide:first-child{grid-column:1/-1}.client-editor .client-address-input{min-height:64px}}
+@media(max-width:650px){.rate-form-surface{padding:16px}.calculator-page .calculator-meta{grid-template-columns:1fr}.calculator-page .calculator-input-panel{padding:16px}}
+
+/* Multiline rate description: uniform initial height, with local scrolling for longer text. */
+.rate-form-surface .rate-config-fields .rate-description-input{display:block;box-sizing:border-box;height:64px;min-height:64px;line-height:20px;padding:8px 10px;resize:vertical;overflow-y:auto;overflow-wrap:anywhere}
+
+/* Rate form header actions: no standalone Autofill row. */
+.rate-create-configuring>.page-heading,.rate-edit-title-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rate-edit-title-row{margin-bottom:16px}
+.rate-edit-title-row>h1{margin:0;min-width:0;overflow-wrap:anywhere}
+.rate-header-autofill{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-width:0;margin-left:auto}
+.rate-header-autofill>button{flex-shrink:0;white-space:nowrap}
+.rate-header-autofill>.subtext{max-width:240px;text-align:right;margin:0;overflow-wrap:anywhere}
+.rate-header-autofill>.subtext:empty{display:none}
+.rate-form-surface .rate-form-topline{grid-template-columns:minmax(0,1fr);padding-bottom:12px}
+.rate-form-surface .rate-config-fields:not(:has(>.rate-form-topline))>.rate-section-freight-information{border-top:0;padding-top:0}
+@media(max-width:650px){.rate-header-autofill{flex-wrap:wrap}.rate-header-autofill>.subtext{max-width:100%}}
+
+/* Independent form columns: validity uses space below commodity settings. */
+.rate-form-surface .rate-config-fields{grid-template-areas:none;grid-template-columns:minmax(0,1fr);align-items:start}
+.rate-form-surface .rate-config-fields>.rate-form-topline{grid-area:auto;grid-column:1/-1}
+.rate-form-surface .rate-config-column{display:grid;align-content:start;min-width:0;gap:0}
+.rate-form-surface .rate-config-column>.rate-compact-section{padding:14px 0;gap:12px}
+.rate-form-surface .rate-config-column>.rate-compact-section:last-child{padding-bottom:14px}
+.rate-form-surface .rate-config-fields:not(:has(>.rate-form-topline)) .rate-section-freight-information{border-top:0;padding-top:0}
+@container (min-width:840px){
+ .rate-form-surface .rate-config-fields{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);grid-template-areas:none;column-gap:28px;row-gap:0}
+ .rate-form-surface .rate-config-column-right{border-left:1px solid var(--shipment-border);padding-left:24px}
+ .rate-form-surface .rate-config-column>.rate-compact-section:first-child{border-top:0;padding-top:0}
+ .rate-form-surface .rate-config-column>.rate-compact-section:last-child{padding-bottom:0}
+ .rate-form-surface .rate-config-fields .rate-freight-row{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Keep editable bracket endpoints together, independent of table column width. */
+.editor-matrix .range-pair {
+  justify-content: center;
+  gap: 4px;
+  max-width: 100%;
+}
+.editor-matrix .range-part {
+  flex: 0 1 auto;
+  gap: 4px;
+  min-width: 0;
+}
+.editor-matrix .range-part .range-number {
+  field-sizing: content;
+  width: 5ch; /* fallback for browsers without field-sizing */
+  min-width: 3ch;
+  max-width: 8ch;
+  padding-inline: 1px;
+}
+@supports (field-sizing: content) {
+  .editor-matrix .range-part .range-number { width: auto; }
+}
+.editor-matrix .range-pair > span:last-child { flex-shrink: 0; }
+@media (max-width: 650px) {
+  .editor-matrix .range-pair, .editor-matrix .range-part { gap: 2px; }
+}
+
+/* Rate overview only: balance column widths and keep header/data aligned. */
+.matrix-frame:has(> .overview-matrix) { overflow-x: auto; }
+.rate-matrix.overview-matrix { min-width: 760px; }
+.rate-matrix.overview-matrix:has(.overview-client) { min-width: 940px; }
+.overview-matrix col.overview-count { width: 9%; }
+.overview-matrix col.overview-weight { width: 23%; }
+.overview-matrix col:nth-last-child(3) { width: 12%; } /* Status */
+.overview-matrix col.overview-date { width: 16%; }
+.overview-matrix col.actions-col { width: 80px; }
+.overview-matrix col.overview-client { width: 19%; }
+.overview-matrix th:nth-child(n), .overview-matrix td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+.overview-matrix th { white-space: nowrap; overflow-wrap: normal; }
+.overview-matrix th:last-child, .overview-matrix td:last-child { text-align: center; padding-inline: 6px; }
+.overview-matrix td:nth-last-child(2) { white-space: nowrap; }
+
+/* Overview filters and freight mode: scoped to Publish and Custom Rates. */
+.matrix-toolbar.overview-filter-toolbar { display:flex; align-items:center; justify-content:flex-start; flex-wrap:wrap; gap:8px; }
+.overview-filter-toolbar .overview-search { flex:1 1 190px; min-width:160px; max-width:300px; }
+.overview-filter-toolbar .overview-filter { flex:0 1 150px; width:150px; min-width:130px; }
+.overview-filter-toolbar .app-control, .overview-filter-toolbar .app-button { min-height:36px; }
+.rate-matrix.overview-matrix { min-width:920px; }
+.rate-matrix.overview-matrix:has(.overview-client) { min-width:1080px; }
+.overview-matrix col.overview-freight { width:125px; }
+.overview-matrix col.overview-count { width:70px; }
+.overview-matrix col.overview-weight { width:190px; }
+.overview-matrix col:nth-last-child(3) { width:90px; }
+.overview-matrix col.overview-date { width:125px; }
+.overview-matrix col.overview-client { width:160px; }
+.overview-matrix .overview-freight-label { display:inline-flex; align-items:center; gap:7px; white-space:nowrap; }
+.overview-freight-label svg { flex-shrink:0; color:#777580; }
+@media(max-width:650px) { .overview-filter-toolbar .overview-search { flex-basis:100%; max-width:none; } .overview-filter-toolbar .overview-filter { flex:1 1 140px; } }
+
+/* Service mode: retain readable labels without compressing overview columns. */
+.rate-matrix.overview-matrix { min-width:1060px; }
+.rate-matrix.overview-matrix:has(.overview-client) { min-width:1220px; }
+.overview-matrix col.overview-service { width:140px; }
+
+/* Cargo measurements: scoped to the Shipping Calculator, not rate matrices. */
+.calculator-dimension-editor{display:grid;gap:12px;min-width:0}
+.calculator-dimension-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.calculator-dimension-heading>button{width:auto;min-width:144px}
+.calculator-dimension-group{min-width:0;padding:10px 12px;border:1px solid #e2e4ea;border-radius:8px;background:#faf9fc;display:grid;gap:8px}
+.calculator-dimension-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.calculator-dimension-summary{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.calculator-volume-summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;padding:12px 14px;background:#f3f0fc;color:#5542bd;border-radius:8px;font-size:13px}
+.calculator-volume-summary strong{font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;text-align:right}
+.calculator-volume-summary .subtext{grid-column:1/-1}
+.calculator-reference-dimensions{border:1px solid #e2e4ea;border-radius:8px;padding:12px;display:grid;gap:12px}
+.calculator-reference-toggle{display:flex;align-items:center;gap:10px;text-align:left;width:100%;font-size:13px;font-weight:500;color:#353440;border-radius:6px;background:transparent;border:0}
+.calculator-reference-toggle>span{flex:1;min-width:0}
+.calculator-reference-toggle small{display:block;font-weight:400;color:#666670;margin-top:3px;font-size:12px}
+.calculator-reference-toggle:focus-visible{outline:2px solid #6250da;outline-offset:3px}
+@media(max-width:1150px){.calculator-dimension-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.calculator-dimension-heading>button{width:100%}.calculator-dimension-fields{grid-template-columns:1fr}.calculator-volume-summary{grid-template-columns:1fr}.calculator-volume-summary strong{text-align:left}}
+.calculator-volume-summary[aria-invalid="true"]{outline:1px solid #b42318;outline-offset:1px}
+.calculator-volume-summary:focus-visible{outline:2px solid #6250da;outline-offset:3px}
+
+
